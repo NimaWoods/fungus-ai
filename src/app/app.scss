@@ -6,9 +6,29 @@ html, body {
 }
 
 .header {
-  display: flex;
-  justify-content: center;
+  justify-content: left;
   padding: 1rem;
+  display: flex;
+  align-items: center;
+
+  .logo-wrapper {
+    border-radius: 25%;
+  }
+
+  .logo:hover {
+    background-color: red;
+  }
+
+  .navbar-entry {
+    margin-left: 1rem;
+    font-weight: bold;
+    color: $color-purple-glow;
+  }
+
+  button:hover {
+    background-color: $color-bg-elevated;
+    color: $color-purple-glow;
+  }
 }
 
 .main-content {

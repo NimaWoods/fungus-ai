@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { FaIconLibrary } from '@fortawesome/angular-fontawesome';
 import { faPaperPlane } from '@fortawesome/free-solid-svg-icons';
 
@@ -8,11 +8,10 @@ import { faPaperPlane } from '@fortawesome/free-solid-svg-icons';
   standalone: false,
   styleUrl: './app.scss'
 })
+
 export class App {
   // Define the icon for use in the template
   faPaperPlane = faPaperPlane;
-
-  protected readonly title = signal('mushroom-ai');
 
   constructor(library: FaIconLibrary) {
     // Add the icon to the library for use in the template

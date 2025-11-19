@@ -1,16 +1,20 @@
 @use "colors" as *;
 
+$fonts: Arial, Helvetica, sans-serif;
+$font-size: 16px;
+
 :root {
   background-color: $color-bg;
 
   p {
     color: $color-text;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-family: $fonts;
+    font-size: $font-size;
   }
 
   textarea {
     color: $color-text;
+    font-family: $fonts;
     text-align: left;
     padding-top: 1.5em;
     box-sizing: border-box;
@@ -21,13 +25,18 @@
   }
 
   button {
+    color: $color-text;
+    font-size: $font-size;
+    font-family: $fonts;
     background-color: transparent;
     border: none;
     cursor: pointer;
     padding: 10px;
+    border-radius: 10px;
   }
 
-  .button:hover {
-    background-color: $color-bg-elevated;
+  .title {
+    font-weight: bold;
+    color: $color-primary-dark
   }
 }

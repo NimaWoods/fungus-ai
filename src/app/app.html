@@ -2,19 +2,31 @@
   <body>
   <div class="wrap">
     <div class="header">
-      <button>
-        <img ngSrc="assets/images/logo.png" width="50" height="50" alt="logo">
-      </button>
+      <div class="logo-wrapper">
+        <button>
+          <img ngSrc="assets/images/logo.png" width="50" height="50" alt="logo">
+        </button>
+      </div>
+      <div class="navbar">
+        <button>Lorem</button>
+        <button>Ipsum</button>
+        <button>Dolor</button>
+        <button>Sit</button>
+        <button>Amet</button>
+        <button>Consectetur</button>
+      </div>
     </div>
 
     <div class="main-content">
       <div class="chat-container">
         <p>ChatGPT ist ne geile Sau</p>
       </div>
+
+      <!-- TODO: Maybe add some suggestion boxes here -->
       <div class="text-input-container">
         <textarea placeholder="Type your message..."></textarea>
         <button (click)="sendMessage()">
-          <fa-icon [icon]="faPaperPlane" class="text-icon" (click)="sendMessage()"></fa-icon>
+          <fa-icon [icon]="faPaperPlane" class="text-icon"></fa-icon>
         </button>
       </div>
     </div>
