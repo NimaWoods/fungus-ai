@@ -1,0 +1,26 @@
+// Primary Brand
+$color-primary: #32ff6a;      // Biolumineszenz-Spore-Grün (Leuchtakzent)
+$color-primary-dark: #1ad14e; // Dekompression für Hover/Fokus
+$color-purple-glow: #7a5bff;  // Organisch-digitaler Glow-Akzent
+
+// Backgrounds
+$color-bg: #0a0f14;           // Tiefsee-Nachtblau (Haupt-Background)
+$color-bg-elevated: #101820;  // Karten / Panels
+$color-bg-highlight: #0f1f29; // Hervorhebung ohne harte Kontraste
+
+// Text
+$color-text: #e3f7e8;         // Primärer Text – leicht grünlich für organisches Gefühl
+$color-text-muted: #8aa8a2;   // Sekundärtext – gedämpft, gut lesbar
+
+// Borders & Lines
+$color-border: rgba(255, 255, 255, 0.08);
+$color-border-strong: rgba(255, 255, 255, 0.16);
+
+// Status-Colors (freundliche AI statt Alarmanlage)
+$color-success: #4dffb0;
+$color-warning: #e0fb3a;
+$color-danger: #ff4d8b;
+
+// Shadows / Glows
+$shadow-glow-primary: 0 0 12px rgba(50, 255, 106, 0.45);
+$shadow-glow-purple: 0 0 14px rgba(122, 91, 255, 0.35);
